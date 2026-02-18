@@ -1,16 +1,54 @@
-# React + Vite
+# Task Management Web App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-stack task management application built with React and Node.js.
 
-Currently, two official plugins are available:
+## What This Project Does
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+This application allows users to:
+- View a list of tasks
+- Assign and display tags
+- Navigate between individual task pages
+- Fetch data from a backend API
 
-## React Compiler
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies Used
 
-## Expanding the ESLint configuration
+Frontend:
+- React (Vite)
+- React Router
+- CSS
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Backend:
+- Node.js
+- Express
+- REST API
+
+
+## How to Run
+
+### Backend
+1. Navigate to the server folder
+2. Run:
+   npm install
+   node server.js
+
+Server runs on: http://localhost:3010
+
+### Frontend
+1. Navigate to the client folder
+2. Run:
+   npm install
+   npm run dev
+
+App runs on: http://localhost:5173
+
+
+### This was a solo project. I implemented both frontend and backend.
+
+
+## What I Learned
+
+- Improved understanding of client-side routing
+- Better handling of asynchronous data
+- Structuring scalable React components
+- 
